@@ -1,5 +1,3 @@
-# Hybrid-RAG-Model
-A complete local-first Streamlit implementation of an intelligent Retrieval-Augmented Generation (RAG) system  The application uses a  pipeline with query preprocessing, hybrid dense+sparse retrieval, neural re-ranking, optional Ollama-based query refinement, and grounded answer generation from a user-managed knowledge base.
 # Hybrid RAG Streamlit App
 
 A complete local-first Streamlit implementation of an intelligent Retrieval-Augmented Generation (RAG) system inspired by the paper **Enhanced Question Answering via Multi-Stage Search, AI Re-Ranking and Adaptive Queries**. The application uses a paper-aligned pipeline with query preprocessing, hybrid dense+sparse retrieval, neural re-ranking, optional Ollama-based query refinement, and grounded answer generation from a user-managed knowledge base. [file:1]
